@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 fe47afa16a7a1341b2a08b7fb477e3e2a9720454 = <isparkiiy@gmail.com> 1798328429 -0600	commit (initial): feat: add fish
+fe47afa16a7a1341b2a08b7fb477e3e2a9720454 8dafb4ea9a1b609f0dd1a69f661442e8a9d5d9c5 = <isparkiiy@gmail.com> 1798329246 -0600	commit: chore: add a readme.md file
+8dafb4ea9a1b609f0dd1a69f661442e8a9d5d9c5 9e587566d3f6e9348e4567a028372428352220af = <isparkiiy@gmail.com> 1798329802 -0600	commit: chore: add a dependencies list
+9e587566d3f6e9348e4567a028372428352220af d44a1a5ef60e580a33dd3e7fd19338888ea46462 = <isparkiiy@gmail.com> 1798329923 -0600	commit: fix: add a dependencies list in the root
